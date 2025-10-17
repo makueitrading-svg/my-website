@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>سایت من</title>
+  <meta name="description" content="صفحه معرفی — ساخته شده با HTML، CSS و JS" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">لوگو</a>
+      <button id="menuToggle" class="menu-toggle" aria-label="باز/بسته کردن منو">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#home">خانه</a>
+        <a href="#about">درباره</a>
+        <a href="#services">خدمات</a>
+        <a href="#contact">تماس</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>سلام — به سایت من خوش آمدی</h1>
+        <p>این یک قالب ساده و سریع برای شروع است. می‌توانید آن را شخصی‌سازی کنید.</p>
+        <a class="cta" href="#contact">تماس با من</a>
+      </div>
+    </section>
+
+    <section id="about" class="container section">
+      <h2>درباره</h2>
+      <p>چیزی دربارهٔ خودتان یا کسب‌وکارتان بنویسید. هدف، مهارت‌ها یا تاریخچه کوتاه — اینجا جا دارد.</p>
+    </section>
+
+    <section id="services" class="container section">
+      <h2>خدمات</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>خدمت اول</h3>
+          <p>توضیحات کوتاه دربارهٔ خدمت اول</p>
+        </article>
+        <article class="card">
+          <h3>خدمت دوم</h3>
+          <p>توضیحات کوتاه دربارهٔ خدمت دوم</p>
+        </article>
+        <article class="card">
+          <h3>خدمت سوم</h3>
+          <p>توضیحات کوتاه دربارهٔ خدمت سوم</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>تماس</h2>
+      <form id="contactForm" class="contact-form" onsubmit="return submitForm(event)">
+        <label>
+          نام
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          ایمیل
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          پیام
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button type="submit">ارسال</button>
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> همهٔ حقوق محفوظ است.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

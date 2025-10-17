@@ -1,0 +1,39 @@
+:root{
+  --bg:#ffffff;
+  --text:#222;
+  --accent:#0b74de;
+  --muted:#666;
+  --container:1100px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;color:var(--text);background:var(--bg);line-height:1.5}
+.container{max-width:var(--container);margin:0 auto;padding:1rem}
+
+.site-header{background:#f8f9fb;border-bottom:1px solid #eee;position:sticky;top:0;z-index:10}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0.5rem 0}
+.logo{font-weight:700;text-decoration:none;color:var(--text)}
+.menu-toggle{display:none;background:none;border:0;font-size:1.4rem;cursor:pointer}
+
+.main-nav a{margin:0 0.75rem;text-decoration:none;color:var(--text)}
+.hero{padding:4rem 0;background:linear-gradient(180deg,#f6fbff,white)}
+.hero h1{margin:0 0 0.5rem;font-size:2rem}
+.cta{display:inline-block;margin-top:1rem;padding:0.6rem 1rem;background:var(--accent);color:white;border-radius:6px;text-decoration:none}
+
+.section{padding:2.5rem 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{padding:1rem;border:1px solid #eee;border-radius:8px;background:white}
+.contact-form{display:grid;gap:0.8rem;max-width:580px}
+.contact-form label{display:flex;flex-direction:column;font-size:0.95rem;color:var(--muted)}
+.contact-form input,.contact-form textarea{padding:0.6rem;border:1px solid #ddd;border-radius:6px}
+.contact-form button{padding:0.6rem 1rem;border:0;background:var(--accent);color:white;border-radius:6px;cursor:pointer}
+.form-status{margin-top:0.5rem;color:var(--muted)}
+
+.site-footer{border-top:1px solid #eee;padding:1rem 0;text-align:center;color:var(--muted);font-size:0.95rem}
+
+/* responsive */
+@media (max-width:900px){
+  .main-nav{position:absolute;right:0;left:0;background:white;padding:1rem;display:none;flex-direction:column;gap:0.5rem;border-bottom:1px solid #eee}
+  .menu-toggle{display:block}
+  .main-nav.show{display:flex}
+}
